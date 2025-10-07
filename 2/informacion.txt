@@ -1,0 +1,6 @@
+Nombre: [Julio Rivas]
+Edad: [25]
+Carrera: [Tecnicatura en Programación]
+
+Fecha de modificación: 2025-10-07 22:01:08
+
